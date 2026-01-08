@@ -1,6 +1,5 @@
 {
   "private": true,
-  "name": "convex-tanstack-kit",
   "type": "module",
   "scripts": {},
   "dependencies": {

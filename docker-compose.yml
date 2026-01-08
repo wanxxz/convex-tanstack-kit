@@ -1,13 +1,11 @@
 services:
   workspace:
-    container_name: workspace
     image: node:22
     volumes:
       - .:/workspace:cached
     command: sleep infinity
 
   convex-backend:
-    container_name: convex-backend
     image: ghcr.io/get-convex/convex-backend:latest
     stop_grace_period: 10s
     stop_signal: SIGINT
@@ -53,7 +51,6 @@ services:
       start_period: 10s
 
   convex-dashboard:
-    container_name: convex-dashboard
     image: ghcr.io/get-convex/convex-dashboard:latest
     stop_grace_period: 10s
     stop_signal: SIGINT
