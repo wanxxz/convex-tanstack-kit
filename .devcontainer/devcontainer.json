@@ -1,12 +1,4 @@
 {
-  "customizations": {
-    "vscode": {
-      "extensions": [
-        "EditorConfig.EditorConfig",
-        "esbenp.prettier-vscode"
-      ]
-    }
-  },
   "dockerComposeFile": "../docker-compose.yml",
   "name": "convex-tanstack-kit",
   "runArgs": [
